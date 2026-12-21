@@ -5,7 +5,7 @@
 
 [![CI](https://github.com/KanadeK/data-xray-local/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/data-xray-local/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/data-xray-local)](https://github.com/KanadeK/data-xray-local/releases/tag/v0.1.0)
-[![License: MIT](https://img.shields.io/badge/License-MIT-8fffc1.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [English](README.md) · 当前状态：**v0.1.0**
 
@@ -170,5 +170,5 @@ python scripts/release_check.py
 **为什么不自动删除？** 记者与法律工作流需要保持来源证据，破坏性清理可能损坏溯源。因此 v0.1.0
 只读并给出建议。
 
-代码使用 [MIT](LICENSE)；合成样例使用 CC0-1.0。
+代码使用 [MITNC-1.0](LICENSE)；合成样例使用 CC0-1.0。
 

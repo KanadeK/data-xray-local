@@ -5,7 +5,7 @@
 
 [![CI](https://github.com/KanadeK/data-xray-local/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/data-xray-local/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/data-xray-local)](https://github.com/KanadeK/data-xray-local/releases/tag/v0.1.0)
-[![License: MIT](https://img.shields.io/badge/License-MIT-8fffc1.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 [简体中文](README.zh-CN.md) · Current status: **v0.1.0**
 
